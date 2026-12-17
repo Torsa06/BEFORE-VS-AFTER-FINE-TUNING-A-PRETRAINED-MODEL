@@ -1,0 +1,45 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Experiment outputs, checkpoints, and saved models
+outputs/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Hugging Face / Dataset caches
+.cache/
+huggingface_cache/
+datasets_cache/
+
+# Logs & temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
