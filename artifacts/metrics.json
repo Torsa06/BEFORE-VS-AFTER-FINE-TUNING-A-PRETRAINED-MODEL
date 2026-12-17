@@ -1,0 +1,147 @@
+{
+  "experiment_metadata": {
+    "completed_at_utc": "2026-12-17T14:37:17.504382+00:00",
+    "model_name": "distilbert-base-uncased",
+    "dataset_name": "rotten_tomatoes",
+    "train_samples": 1000,
+    "test_samples": 300,
+    "max_length": 128,
+    "num_train_epochs": 1,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "label_mapping": {
+      "0": "negative",
+      "1": "positive"
+    },
+    "same_model_instance_fine_tuned": true,
+    "same_test_set_used": true
+  },
+  "hardware": {
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_gb": 8.0,
+    "cuda_available": true,
+    "mps_available": false,
+    "fp16_supported": true,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "torch_version": "2.6.0+cu124"
+  },
+  "model_initialization": {
+    "model_name": "distilbert-base-uncased",
+    "num_labels": 2,
+    "seed": 42,
+    "device": "cuda",
+    "classification_head_status": "randomly_initialized",
+    "label_mapping": {
+      "0": "negative",
+      "1": "positive"
+    },
+    "total_parameters": 66955010,
+    "trainable_parameters": 66955010,
+    "initialized_at_utc": "2026-12-17T14:36:56.063500+00:00"
+  },
+  "before_training": {
+    "accuracy": 0.43333333333333335,
+    "accuracy_percent": 43.33,
+    "correct_predictions": 130,
+    "incorrect_predictions": 170,
+    "total_samples": 300,
+    "confusion_matrix": [
+      [
+        117,
+        34
+      ],
+      [
+        136,
+        13
+      ]
+    ],
+    "eval_elapsed_seconds": 0.398
+  },
+  "training": {
+    "epochs_completed": 1.0,
+    "global_step": 63,
+    "train_loss": 0.6655,
+    "train_elapsed_seconds": 12.359,
+    "train_samples_per_second": 81.88,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "fp16_enabled": true,
+    "saved_model_dir": "D:\\Projects\\BEFORE VS AFTER FINE TUNING A PRETRAINED MODEL\\outputs\\fine_tuned_distilbert"
+  },
+  "after_training": {
+    "accuracy": 0.68,
+    "accuracy_percent": 68.0,
+    "correct_predictions": 204,
+    "incorrect_predictions": 96,
+    "total_samples": 300,
+    "confusion_matrix": [
+      [
+        138,
+        13
+      ],
+      [
+        83,
+        66
+      ]
+    ],
+    "eval_elapsed_seconds": 0.461
+  },
+  "comparison": {
+    "before_accuracy": 0.43333333333333335,
+    "after_accuracy": 0.68,
+    "accuracy_improvement": 0.246667,
+    "accuracy_improvement_percent": 24.67,
+    "correct_predictions_delta": 74
+  },
+  "demo_sentences": [
+    {
+      "sentence": "A heartwarming film with brilliant acting",
+      "before_sentiment": "Negative",
+      "before_confidence": 0.5192,
+      "before_probabilities": {
+        "negative": 0.519219160079956,
+        "positive": 0.48078078031539917
+      },
+      "after_sentiment": "Positive",
+      "after_confidence": 0.5978,
+      "after_probabilities": {
+        "negative": 0.40221598744392395,
+        "positive": 0.5977839827537537
+      }
+    },
+    {
+      "sentence": "A dull and lifeless mess",
+      "before_sentiment": "Negative",
+      "before_confidence": 0.5122,
+      "before_probabilities": {
+        "negative": 0.5121741890907288,
+        "positive": 0.48782578110694885
+      },
+      "after_sentiment": "Negative",
+      "after_confidence": 0.5705,
+      "after_probabilities": {
+        "negative": 0.5704958438873291,
+        "positive": 0.4295041561126709
+      }
+    },
+    {
+      "sentence": "I wanted to love it, but it fell flat",
+      "before_sentiment": "Negative",
+      "before_confidence": 0.5007,
+      "before_probabilities": {
+        "negative": 0.5007243156433105,
+        "positive": 0.49927568435668945
+      },
+      "after_sentiment": "Negative",
+      "after_confidence": 0.5462,
+      "after_probabilities": {
+        "negative": 0.5462162494659424,
+        "positive": 0.45378372073173523
+      }
+    }
+  ]
+}
